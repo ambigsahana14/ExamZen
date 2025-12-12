@@ -1,0 +1,29 @@
+{
+  "questions": [
+    { "question": "Who developed Python?", "options": ["a) Dennis Ritchie", "b) Bjarne Stroustrup", "c) Guido van Rossum", "d) James Gosling"], "answer": "c) Guido van Rossum" },
+    { "question": "What is the file extension for Python files?", "options": ["a) .pt", "b) .pyt", "c) .python", "d) .py"], "answer": "d) .py" },
+    { "question": "Which keyword is used to define a function in Python?", "options": ["a) function", "b) def", "c) fun", "d) define"], "answer": "b) def" },
+    { "question": "What is the output of: print(2 ** 3)?", "options": ["a) 6", "b) 8", "c) 9", "d) 5"], "answer": "b) 8" },
+    { "question": "Which of the following is a valid variable name in Python?", "options": ["a) 2name", "b) @name", "c) name_2", "d) name-2"], "answer": "c) name_2" },
+    { "question": "What data type is the result of: 5 / 2?", "options": ["a) int", "b) float", "c) str", "d) bool"], "answer": "b) float" },
+    { "question": "Which keyword is used for a loop in Python?", "options": ["a) repeat", "b) for", "c) iterate", "d) loop"], "answer": "b) for" },
+    { "question": "What does the len() function do?", "options": ["a) Calculates sum", "b) Converts string", "c) Returns length", "d) Prints text"], "answer": "c) Returns length" },
+    { "question": "Which of these is a mutable data type?", "options": ["a) tuple", "b) string", "c) list", "d) int"], "answer": "c) list" },
+    { "question": "How do you insert comments in Python?", "options": ["a) //", "b) /* */", "c) #", "d) <!-- -->"], "answer": "c) #" },
+    { "question": "What is the output of: print('Hello' + 'World')?", "options": ["a) Hello World", "b) HelloWorld", "c) Hello+World", "d) Error"], "answer": "b) HelloWorld" },
+    { "question": "Which of the following is used to handle exceptions?", "options": ["a) if-else", "b) try-except", "c) for-while", "d) def-return"], "answer": "b) try-except" },
+    { "question": "What is the output of bool(0) in Python?", "options": ["a) True", "b) 0", "c) False", "d) Error"], "answer": "c) False" },
+    { "question": "How do you create a dictionary in Python?", "options": ["a) []", "b) ()", "c) {}", "d) <>"], "answer": "c) {}" },
+    { "question": "What does range(5) return?", "options": ["a) [1, 2, 3, 4, 5]", "b) [0, 1, 2, 3, 4]", "c) (0, 5)", "d) Error"], "answer": "b) [0, 1, 2, 3, 4]" },
+    { "question": "What is the output of type('Hello')?", "options": ["a) int", "b) str", "c) bool", "d) list"], "answer": "b) str" },
+    { "question": "Which function is used to get user input?", "options": ["a) input()", "b) get()", "c) read()", "d) user()"], "answer": "a) input()" },
+    { "question": "What is the default return value of a function with no return statement?", "options": ["a) 0", "b) Empty string", "c) None", "d) Error"], "answer": "c) None" },
+    { "question": "Which symbol is used for exponentiation?", "options": ["a) ^", "b) **", "c) //", "d) %%"], "answer": "b) **" },
+    { "question": "Which of these is used to define a block in Python?", "options": ["a) {}", "b) ()", "c) Tabs or indentation", "d) Semicolons"], "answer": "c) Tabs or indentation" },
+    { "question": "Which of these is a Python IDE?", "options": ["a) Eclipse", "b) NetBeans", "c) PyCharm", "d) Sublime"], "answer": "c) PyCharm" },
+    { "question": "What will print(10 // 3) output?", "options": ["a) 3.33", "b) 3", "c) 4", "d) Error"], "answer": "b) 3" },
+    { "question": "What is used to install external packages in Python?", "options": ["a) pip", "b) push", "c) install", "d) run"], "answer": "a) pip" },
+    { "question": "Which module is used for regular expressions in Python?", "options": ["a) regex", "b) re", "c) string", "d) match"], "answer": "b) re" },
+    { "question": "What is the output of print(type([1, 2, 3]))?", "options": ["a) <class 'set'>", "b) <class 'list'>", "c) <class 'dict'>", "d) <class 'tuple'>"], "answer": "b) <class 'list'>" }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "questions": [
+    { "question": "Who is the father of C language?", "options": ["a) James Gosling", "b) Bjarne Stroustrup", "c) Dennis Ritchie", "d) Guido van Rossum"], "answer": "c) Dennis Ritchie" },
+    { "question": "Which of the following is a valid C variable name?", "options": ["a) int", "b) 1value", "c) value_1", "d) value-1"], "answer": "c) value_1" },
+    { "question": "C programs are saved with which extension?", "options": ["a) .txt", "b) .cp", "c) .exe", "d) .c"], "answer": "d) .c" },
+    { "question": "Which symbol is used to end a statement in C?", "options": ["a) .", "b) ,", "c) ;", "d) :"], "answer": "c) ;" },
+    { "question": "Which of the following is a correct format specifier for int in C?", "options": ["a) %d", "b) %c", "c) %f", "d) %s"], "answer": "a) %d" },
+    { "question": "What is the output of printf('%d', 10 + 5);?", "options": ["a) 10", "b) 5", "c) 15", "d) Error"], "answer": "c) 15" },
+    { "question": "Which header file is required to use printf() and scanf()?", "options": ["a) stdlib.h", "b) stdio.h", "c) string.h", "d) conio.h"], "answer": "b) stdio.h" },
+    { "question": "Which keyword is used to define a function in C?", "options": ["a) func", "b) function", "c) define", "d) None of the above"], "answer": "d) None of the above" },
+    { "question": "What is the index of the first element in an array in C?", "options": ["a) 1", "b) -1", "c) 0", "d) Depends on compiler"], "answer": "c) 0" },
+    { "question": "Which loop is guaranteed to execute at least once?", "options": ["a) for", "b) while", "c) do-while", "d) None"], "answer": "c) do-while" },
+    { "question": "Which operator is used for logical AND in C?", "options": ["a) &", "b) &&", "c) and", "d) ||"], "answer": "b) &&" },
+    { "question": "What does the sizeof() operator do?", "options": ["a) Tells number of characters", "b) Gives memory size in bytes", "c) Returns pointer value", "d) None"], "answer": "b) Gives memory size in bytes" },
+    { "question": "Which function is used to get input from the user?", "options": ["a) printf()", "b) gets()", "c) scanf()", "d) cin"], "answer": "c) scanf()" },
+    { "question": "What is the output of: printf('%c', 'A' + 1);?", "options": ["a) A", "b) B", "c) 1", "d) 66"], "answer": "b) B" },
+    { "question": "What is a pointer in C?", "options": ["a) A variable that stores value", "b) A keyword", "c) A variable that stores the address of another variable", "d) An operator"], "answer": "c) A variable that stores the address of another variable" },
+    { "question": "Which of these is not a valid data type in C?", "options": ["a) int", "b) float", "c) double", "d) decimal"], "answer": "d) decimal" },
+    { "question": "Which function is used to dynamically allocate memory?", "options": ["a) malloc()", "b) alloc()", "c) calloc()", "d) new"], "answer": "a) malloc()" },
+    { "question": "Which keyword is used to return a value from a function in C?", "options": ["a) return", "b) yield", "c) send", "d) give"], "answer": "a) return" },
+    { "question": "What is the correct syntax for a function declaration in C?", "options": ["a) function func(int a);", "b) void func(int a);", "c) func(int a) void;", "d) void func(int a)"], "answer": "b) void func(int a);" },
+    { "question": "Which of the following is true about an array in C?", "options": ["a) An array is a dynamic data structure", "b) Arrays can hold different data types", "c) Arrays are stored in contiguous memory locations", "d) Arrays can only be used with numbers"], "answer": "c) Arrays are stored in contiguous memory locations" }
+  ]
+}
